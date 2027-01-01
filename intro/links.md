@@ -83,9 +83,9 @@ To draw the link, we can imagine the link is a pipe (similar to the water analog
 
 <img width="600px" src="/assets/intro/1-61-pipe1.png">
 
-Suppose we want to send a 50-byte packet across the link. In the pipe view, we can show a frozen moment in time with the packet being sent along the link.
+Suppose we want to send a 50-bit packet across the link. In the pipe view, we can show a frozen moment in time with the packet being sent along the link.
 
-The packet is arranged in a rectangle, where the height of the rectangle tells us how many bytes were placed on the wire in a single time step. At every time step, the packet slides right in the pipe. Eventually, the packet starts to exit the pipe, and at each time step, one column of the rectangle exits the pipe.
+The packet is arranged in a rectangle, where the height of the rectangle tells us how many bits were placed on the wire in a single time step. At every time step, the packet slides right in the pipe. Eventually, the packet starts to exit the pipe, and at each time step, one column of the rectangle exits the pipe.
 
 <img width="900px" src="/assets/intro/1-62-pipe2.png">
 
